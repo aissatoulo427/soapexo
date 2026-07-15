@@ -1,0 +1,6 @@
+# Build Maven
+/target/
+
+# Fichiers IDE
+/.idea/
+*.iml
